@@ -852,9 +852,9 @@
 <tspan x="545" y="470"></tspan>
 <tspan x="545" y="490">- GitHub Stats ------------------------------------------</tspan>
 <tspan x="545" y="510">. <tspan class="key">Repos</tspan>: <tspan class="dots">................</tspan> <tspan class="value">9</tspan> | <tspan class="key">Stars</tspan>: <tspan class="dots">................</tspan> <tspan class="value">7</tspan></tspan>
-<tspan x="545" y="530">. <tspan class="key">Commits</tspan>: <tspan class="dots">............</tspan> <tspan class="value">168</tspan> | <tspan class="key">Followers</tspan>: <tspan class="dots">...........</tspan> <tspan class="value">14</tspan></tspan>
-<tspan x="545" y="550">. <tspan class="key">PRs</tspan>: <tspan class="dots">..................</tspan> <tspan class="value">8</tspan> | <tspan class="key">Issues</tspan>: <tspan class="dots">...............</tspan> <tspan class="value">0</tspan></tspan>
-<tspan x="545" y="570">. <tspan class="key">Streak</tspan>: <tspan class="dots">..........</tspan> <tspan class="value">0 days</tspan> | <tspan class="key">Last year</tspan>: <tspan class="dots">...........</tspan> <tspan class="value">45</tspan></tspan>
+<tspan x="545" y="530">. <tspan class="key">Commits</tspan>: <tspan class="dots">............</tspan> <tspan class="value">169</tspan> | <tspan class="key">Followers</tspan>: <tspan class="dots">...........</tspan> <tspan class="value">14</tspan></tspan>
+<tspan x="545" y="550">. <tspan class="key">PRs</tspan>: <tspan class="dots">..................</tspan> <tspan class="value">5</tspan> | <tspan class="key">Issues</tspan>: <tspan class="dots">...............</tspan> <tspan class="value">0</tspan></tspan>
+<tspan x="545" y="570">. <tspan class="key">Streak</tspan>: <tspan class="dots">...........</tspan> <tspan class="value">1 day</tspan> | <tspan class="key">Last year</tspan>: <tspan class="dots">...........</tspan> <tspan class="value">46</tspan></tspan>
 <tspan x="545" y="590">. <tspan class="key">Top languages</tspan>: <tspan class="dots">..................</tspan> <tspan class="value">Vue, JavaScript, C++</tspan></tspan>
 </text>
 </svg>
