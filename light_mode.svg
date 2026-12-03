@@ -829,7 +829,7 @@
 <text fill="#24292f">
 <tspan x="545" y="30">- razor@folf --------------------------------------------</tspan>
 <tspan x="545" y="50">. <tspan class="key">OS</tspan>: <tspan class="dots">.....................................</tspan> <tspan class="value">macOS, Linux</tspan></tspan>
-<tspan x="545" y="70">. <tspan class="key">Uptime</tspan>: <tspan class="dots">....................</tspan> <tspan class="value">6 years, 1 month, 20 days</tspan></tspan>
+<tspan x="545" y="70">. <tspan class="key">Uptime</tspan>: <tspan class="dots">....................</tspan> <tspan class="value">6 years, 1 month, 22 days</tspan></tspan>
 <tspan x="545" y="90">. <tspan class="key">Kernel</tspan>: <tspan class="dots">..............</tspan> <tspan class="value">Software Engineer, IoT tinkerer</tspan></tspan>
 <tspan x="545" y="110"></tspan>
 <tspan x="545" y="130">. <tspan class="key">Languages.Front</tspan>: <tspan class="dots">..............</tspan> <tspan class="value">TypeScript, React, Vue</tspan></tspan>
@@ -852,9 +852,9 @@
 <tspan x="545" y="470"></tspan>
 <tspan x="545" y="490">- GitHub Stats ------------------------------------------</tspan>
 <tspan x="545" y="510">. <tspan class="key">Repos</tspan>: <tspan class="dots">................</tspan> <tspan class="value">9</tspan> | <tspan class="key">Stars</tspan>: <tspan class="dots">................</tspan> <tspan class="value">7</tspan></tspan>
-<tspan x="545" y="530">. <tspan class="key">Commits</tspan>: <tspan class="dots">............</tspan> <tspan class="value">181</tspan> | <tspan class="key">Followers</tspan>: <tspan class="dots">...........</tspan> <tspan class="value">14</tspan></tspan>
+<tspan x="545" y="530">. <tspan class="key">Commits</tspan>: <tspan class="dots">............</tspan> <tspan class="value">182</tspan> | <tspan class="key">Followers</tspan>: <tspan class="dots">...........</tspan> <tspan class="value">14</tspan></tspan>
 <tspan x="545" y="550">. <tspan class="key">PRs</tspan>: <tspan class="dots">..................</tspan> <tspan class="value">5</tspan> | <tspan class="key">Issues</tspan>: <tspan class="dots">...............</tspan> <tspan class="value">0</tspan></tspan>
-<tspan x="545" y="570">. <tspan class="key">Streak</tspan>: <tspan class="dots">...........</tspan> <tspan class="value">1 day</tspan> | <tspan class="key">Last year</tspan>: <tspan class="dots">...........</tspan> <tspan class="value">58</tspan></tspan>
+<tspan x="545" y="570">. <tspan class="key">Streak</tspan>: <tspan class="dots">...........</tspan> <tspan class="value">1 day</tspan> | <tspan class="key">Last year</tspan>: <tspan class="dots">...........</tspan> <tspan class="value">59</tspan></tspan>
 <tspan x="545" y="590">. <tspan class="key">Top languages</tspan>: <tspan class="dots">..................</tspan> <tspan class="value">Vue, JavaScript, C++</tspan></tspan>
 </text>
 </svg>
