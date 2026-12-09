@@ -829,7 +829,7 @@
 <text fill="#24292f">
 <tspan x="545" y="30">- razor@folf --------------------------------------------</tspan>
 <tspan x="545" y="50">. <tspan class="key">OS</tspan>: <tspan class="dots">.....................................</tspan> <tspan class="value">macOS, Linux</tspan></tspan>
-<tspan x="545" y="70">. <tspan class="key">Uptime</tspan>: <tspan class="dots">....................</tspan> <tspan class="value">6 years, 1 month, 27 days</tspan></tspan>
+<tspan x="545" y="70">. <tspan class="key">Uptime</tspan>: <tspan class="dots">....................</tspan> <tspan class="value">6 years, 1 month, 28 days</tspan></tspan>
 <tspan x="545" y="90">. <tspan class="key">Kernel</tspan>: <tspan class="dots">..............</tspan> <tspan class="value">Software Engineer, IoT tinkerer</tspan></tspan>
 <tspan x="545" y="110"></tspan>
 <tspan x="545" y="130">. <tspan class="key">Languages.Front</tspan>: <tspan class="dots">..............</tspan> <tspan class="value">TypeScript, React, Vue</tspan></tspan>
